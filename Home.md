@@ -25,4 +25,4 @@
 | **Domain** | E-commerce / Entertainment |
 | **Users** | Administrators, Customers, Guests |
 | **Core feature** | Seat booking with double-booking protection & cross-selling |
-| **Platform** | Web (HTML/JS/Tailwind frontend, MySQL DB, Backend API) |
+| **Platform** | Web (Python Backend, JS/HTML/CSS Frontend, MySQL DB, Backend API) |
