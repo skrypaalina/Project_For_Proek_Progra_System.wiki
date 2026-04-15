@@ -15,8 +15,8 @@
 ## Contents
 
 * [Vision](Vision)
-* [Use Cases](Use Cases)
-* [Non-Functional Requirements](Non-Functional Requirements)
+* [Use Cases](Use-Cases)
+* [Non-Functional Requirements](Non-Functional-Requirements)
 
 ## Quick Summary
 
