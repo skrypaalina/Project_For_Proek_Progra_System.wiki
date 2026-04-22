@@ -1,18 +1,19 @@
 # 1. Vision
 
 ## 1.1 Problem
-Процес купівлі квитків у кіно часто супроводжується чергами, а бронювання телефоном призводить до помилок та конфліктів (подвійне бронювання одного місця). Крім того, кінотеатр втрачає потенційний прибуток через неможливість зручно продавати супутні товари (попкорн, мерч) етапі онлайн-замовлення, а клієнти не мають єдиної системи накопичення бонусів для підвищення лояльності.
+The process of buying movie tickets is often accompanied by long lines, and phone reservations lead to errors and conflicts (such as double bookings for the same seat). In addition, the theater loses potential revenue because it cannot conveniently sell ancillary products (popcorn, merchandise) during the online ordering process, and customers lack a unified rewards system to boost loyalty.
 
 ## 1.2 Solution
-Cinema Management System — це веб-додаток, який централізує процес продажу квитків та управління розкладом. Клієнти можуть самостійно обирати місця через візуальну інтерактивну карту, купувати супутні товари та оплачувати замовлення онлайн із гарантованим захистом від подвійного бронювання. Адміністратори отримують зручну панель для управління каталогом фільмів, розкладом сеансів та цінами. Система автоматично нараховує бонуси за покупки, стимулюючи клієнтів повертатися.
+The Cinema Management System is a web application that centralizes ticket sales and schedule management. Customers can select seats themselves using a visual interactive map, purchase related merchandise, and pay for orders online with guaranteed protection against double bookings. Administrators have a convenient dashboard for managing the movie catalog, showtimes, and prices. The system automatically awards loyalty points for purchases, encouraging customers to return.
+
 
 ## 1.3 Scope
 
 
 | ✅ In Scope | ❌ Out of Scope |
 | :--- | :--- |
-| Інтерактивна карта залу та онлайн-бронювання | Нативні мобільні додатки (iOS / Android) |
-| Захист від подвійного бронювання (на рівні БД) | Онлайн-стрімінг фільмів на сайті |
-| Система лояльності (накопичення бонусів) | Продаж супутніх товарів (їжа, напої, мерч) |
-| Панель адміністратора (керування фільмами, сеансами) | Інтеграція з фізичними турнікетами |
-| Бронювання всього залу під приватні покази | Складна аналітика з використанням AI |
+| Interactive venue map and online booking | Native mobile apps (iOS / Android)|
+| Protection against double bookings (at the database level) | Online movie streaming on the website |
+| Loyalty Program (Bonus Points) | Sale of related products (food, beverages, merchandise) |
+| Administrator Panel (Manage Movies and Screenings) | Integration with physical turnstiles |
+| Booking the entire venue for private screenings | Advanced analytics using AI |
