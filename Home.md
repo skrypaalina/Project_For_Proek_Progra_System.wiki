@@ -6,9 +6,9 @@
 
 | Name | Role |
 | :--- | :--- |
-| Аліна | Team Lead / Backend  |
-| Марія | Frontend / UI-UX / QA |
-| Катерина | Documentation / DB|
+| Alina | Team Lead / Backend  |
+| Maria | Frontend / UI-UX / QA |
+| Kateryna | Documentation / DB|
 
 **Version:** 1.0 | **Status:** 🟡 In Progress | **Last updated:** 15.04.2026
 
