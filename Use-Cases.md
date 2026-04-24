@@ -5,10 +5,10 @@
 > *Тут згодом можна буде вставити картинку вашої UML Use Case діаграми. 
 
 **Actors:**
-* **Administrator** — керує каталогом фільмів, розкладом сеансів, залами та цінами.
-* **Customer** — авторизований користувач; бронює квитки, купує товари, накопичує/витрачає бонуси.
-* **Guest** — неавторизований відвідувач; переглядає афішу та розклад.
-* **Payment System** — зовнішній актор (API); обробляє транзакції.
+* **Administrator** — manages the movie catalog, showtimes, theaters, and prices.
+* **Customer** — authorized user; books tickets, purchases items, earns/redeems rewards.
+* **Guest** — Unauthorized visitor; viewing the poster and schedule.
+* **Payment System** — external component (API); processes transactions.
 
 ## 2.2 Use Case List
 
